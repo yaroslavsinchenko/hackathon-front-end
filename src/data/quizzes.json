@@ -1,0 +1,690 @@
+{
+  "quizzes": [
+    {
+      "id": "1",
+      "title": "Financial Literacy Fundamentals",
+      "description": "Test your understanding of basic financial concepts and literacy",
+      "difficulty": "Beginner",
+      "questions": 8,
+      "points": 120,
+      "category": "Basics",
+      "passingScore": 7,
+      "quiz": [
+        {
+          "question": "What are the three main areas of financial literacy?",
+          "options": [
+            "Savings, Investment, and Debt management",
+            "Banking, Shopping, and Spending",
+            "Credit cards, Loans, and Insurance",
+            "Budgeting, Taxes, and Retirement"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Financial literacy focuses on savings (putting money aside), investment (growing money), and debt management (handling borrowed money responsibly)."
+        },
+        {
+          "question": "What is an example of 'good debt'?",
+          "options": [
+            "High-interest credit card debt",
+            "A student loan with low interest rate",
+            "Payday loans",
+            "Store credit cards"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Student loans typically have lower interest rates and help you invest in your education, which can increase your earning potential."
+        },
+        {
+          "question": "Why is financial literacy important for teenagers?",
+          "options": [
+            "To impress friends with money knowledge",
+            "To make informed financial decisions early",
+            "To avoid paying any taxes",
+            "To get rich quickly"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Starting financial education early helps you make better money decisions throughout your life and avoid costly mistakes."
+        },
+        {
+          "question": "What does compound interest mean?",
+          "options": [
+            "Interest that decreases over time",
+            "Interest earned on both principal and previously earned interest",
+            "Interest that only applies to loans",
+            "Interest that compounds daily only"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Compound interest means you earn interest on your original money plus any interest you've already earned, creating exponential growth."
+        },
+        {
+          "question": "Which is a sign of good financial literacy?",
+          "options": [
+            "Spending all your money immediately",
+            "Never checking bank statements",
+            "Creating and following a budget",
+            "Avoiding all forms of debt forever"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Creating and following a budget shows you understand how to plan and manage your money effectively."
+        },
+        {
+          "question": "What should you do before making a major financial decision?",
+          "options": [
+            "Ask friends for advice only",
+            "Research and understand all options",
+            "Make the decision quickly",
+            "Ignore the consequences"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Good financial literacy means researching and understanding all your options before making important money decisions."
+        },
+        {
+          "question": "How can financial literacy help with future planning?",
+          "options": [
+            "It guarantees you'll become wealthy",
+            "It helps you set and achieve financial goals",
+            "It eliminates all financial risks",
+            "It makes budgeting unnecessary"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Financial literacy gives you the tools to set realistic financial goals and create plans to achieve them."
+        },
+        {
+          "question": "What's the best way to build financial literacy?",
+          "options": [
+            "Only read one book about money",
+            "Avoid thinking about money until you're older",
+            "Continuously learn and practice good money habits",
+            "Only learn from expensive courses"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Financial literacy is built through continuous learning, practicing good habits, and staying informed about financial topics."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Money & Economics Essentials",
+      "description": "Understanding different forms of money and basic economic concepts",
+      "difficulty": "Beginner",
+      "questions": 10,
+      "points": 150,
+      "category": "Economics",
+      "passingScore": 8,
+      "quiz": [
+        {
+          "question": "What is bitcoin called?",
+          "options": ["Virtual currency", "Online currency", "Mobile currency", "Physical currency"],
+          "correctAnswer": 0,
+          "explanation": "Bitcoin is classified as a virtual currency - a type of unregulated digital money not controlled by central banks."
+        },
+        {
+          "question": "Is virtual currency regulated?",
+          "options": [
+            "Yes, by central banks",
+            "No, it's unregulated",
+            "Only in some countries",
+            "Only Bitcoin is regulated"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Virtual currencies like Bitcoin are unregulated digital money, meaning they're not controlled by central banks or governments."
+        },
+        {
+          "question": "Which of the following describes how economic growth is measured?",
+          "options": [
+            "By calculating inflation-adjusted wages across the country",
+            "Through consumer spending surveys conducted annually",
+            "Using GDP to estimate the value of goods and services",
+            "By counting the number of businesses"
+          ],
+          "correctAnswer": 2,
+          "explanation": "GDP (Gross Domestic Product) measures all goods and services produced in a country and is the primary indicator of economic growth."
+        },
+        {
+          "question": "How is inflation calculated?",
+          "options": [
+            "Average price increase of selected goods and services over one year",
+            "Average price increase of selected goods and services over one month",
+            "Average price increase of selected goods and services over one day",
+            "Only by looking at food prices"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Inflation is calculated by tracking the average price increase of a 'basket' of selected goods and services over a one-year period."
+        },
+        {
+          "question": "What is a key risk of virtual currencies?",
+          "options": [
+            "They're too slow for transactions",
+            "High price volatility and security issues",
+            "They can only be used online",
+            "They're controlled by governments"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Virtual currencies are known for high price volatility (dramatic price swings) and potential security concerns like hacking."
+        },
+        {
+          "question": "What affects currency exchange rates?",
+          "options": [
+            "Only government decisions",
+            "Market demand, economic data, and political events",
+            "Only inflation rates",
+            "The weather"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Exchange rates fluctuate based on market demand, economic data releases, and political events that affect confidence in currencies."
+        },
+        {
+          "question": "What does GDP measure?",
+          "options": [
+            "The total population of a country",
+            "The value of all goods and services produced in a country",
+            "The amount of money in circulation",
+            "The inflation rate of a country"
+          ],
+          "correctAnswer": 1,
+          "explanation": "GDP measures the total value of all goods and services produced within a country's borders during a specific time period."
+        },
+        {
+          "question": "What happens during deflation?",
+          "options": [
+            "Prices increase rapidly",
+            "Your money buys more than before",
+            "Currency becomes worthless",
+            "Banks close down"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Deflation means falling prices, so your money has more purchasing power and can buy more goods and services."
+        },
+        {
+          "question": "Why is cash still important despite digital payments?",
+          "options": [
+            "It's the only legal form of payment",
+            "It's widely accepted and provides immediate payment",
+            "It earns interest",
+            "It can't be stolen"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Cash remains important because it's universally accepted, provides immediate payment, and doesn't require technology or internet access."
+        },
+        {
+          "question": "What should you consider before investing in cryptocurrency?",
+          "options": [
+            "Only the potential profits",
+            "The risks including volatility and lack of regulation",
+            "What your friends are doing",
+            "Only the technology behind it"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Before investing in cryptocurrency, you should understand the risks including high volatility, security concerns, and lack of government backing."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Smart Budgeting Mastery",
+      "description": "Master the art of budgeting and managing your money effectively",
+      "difficulty": "Beginner",
+      "questions": 8,
+      "points": 120,
+      "category": "Budgeting",
+      "passingScore": 7,
+      "quiz": [
+        {
+          "question": "In the 50/30/20 rule, what percentage should go to savings and debt?",
+          "options": ["50%", "30%", "20%", "10%"],
+          "correctAnswer": 2,
+          "explanation": "The 50/30/20 rule allocates 20% of your income to savings and debt repayment, 50% to needs, and 30% to wants."
+        },
+        {
+          "question": "If you overspend on 'wants' one month, what should you do next?",
+          "options": ["Ignore it", "Borrow money", "Adjust your budget next month", "Stop saving completely"],
+          "correctAnswer": 2,
+          "explanation": "If you overspend, the best approach is to adjust your budget for the following month to get back on track with your financial goals."
+        },
+        {
+          "question": "What's the main reason to track your spending?",
+          "options": [
+            "To impress your friends",
+            "To know where your money goes",
+            "To spend more",
+            "To avoid paying taxes"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Tracking spending helps you understand your money habits and identify areas where you can save or need to cut back."
+        },
+        {
+          "question": "Which of the following is a need?",
+          "options": ["Netflix subscription", "New trainers", "School lunch", "Concert tickets"],
+          "correctAnswer": 2,
+          "explanation": "School lunch is a need because it's essential for your health and education. The others are wants - nice to have but not essential."
+        },
+        {
+          "question": "If you earn £300 a month, how much should go toward savings using the 50/30/20 rule?",
+          "options": ["£30", "£60", "£90", "£150"],
+          "correctAnswer": 1,
+          "explanation": "Using the 50/30/20 rule: 20% of £300 = £60 should go toward savings and debt repayment."
+        },
+        {
+          "question": "What should you do if your expenses are higher than your income?",
+          "options": [
+            "Ignore it and hope for the best",
+            "Cut some wants or increase income",
+            "Stop budgeting completely",
+            "Only pay for needs and skip savings"
+          ],
+          "correctAnswer": 1,
+          "explanation": "When expenses exceed income, you need to either reduce spending (especially on wants) or find ways to increase your income."
+        },
+        {
+          "question": "What's the biggest budgeting mistake beginners make?",
+          "options": [
+            "Being too restrictive with fun money",
+            "Tracking every penny",
+            "Setting up automatic savings",
+            "Using budgeting apps"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Being too restrictive often leads to giving up on budgeting entirely. It's important to allow some money for entertainment and treats."
+        },
+        {
+          "question": "How often should you review your budget?",
+          "options": [
+            "Once a year",
+            "Never, once it's set",
+            "Weekly when starting, then monthly",
+            "Only when you overspend"
+          ],
+          "correctAnswer": 2,
+          "explanation": "When starting out, review your budget weekly to stay on track, then move to monthly reviews once you've established good habits."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Investment Fundamentals for Students",
+      "description": "Learn the basics of investing and building wealth over time",
+      "difficulty": "Intermediate",
+      "questions": 7,
+      "points": 140,
+      "category": "Investing",
+      "passingScore": 6,
+      "quiz": [
+        {
+          "question": "What is the most powerful investing tool that students have?",
+          "options": [
+            "Large amounts of money",
+            "Time and compound interest",
+            "Access to insider information",
+            "Advanced trading software"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Time is a student's greatest advantage because compound interest works more effectively over longer periods, even with small amounts."
+        },
+        {
+          "question": "What should you do before starting to invest?",
+          "options": [
+            "Buy individual stocks immediately",
+            "Invest all your savings at once",
+            "Build an emergency fund first",
+            "Take out a loan to invest"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Before investing, you should have an emergency fund of 3-6 months of expenses to cover unexpected costs without touching investments."
+        },
+        {
+          "question": "What's a good starting investment amount for students?",
+          "options": ["$1000 minimum", "$25-100 per month", "$500 all at once", "Wait until you have $10,000"],
+          "correctAnswer": 1,
+          "explanation": "Starting with $25-100 per month allows students to begin investing without straining their budget, and many platforms now have no minimums."
+        },
+        {
+          "question": "What are index funds?",
+          "options": [
+            "Funds that only invest in one company",
+            "Funds that own a piece of the whole market",
+            "Funds that guarantee profits",
+            "Funds only for wealthy investors"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Index funds own a diversified portfolio representing a broad market index, giving you exposure to many companies with one investment."
+        },
+        {
+          "question": "What's the biggest mistake student investors make?",
+          "options": ["Starting too early", "Investing too little", "Trying to get rich quick", "Using robo-advisors"],
+          "correctAnswer": 2,
+          "explanation": "Many students try day trading or chase 'hot tips' hoping to get rich quickly, which usually leads to losses. Slow and steady investing works better."
+        },
+        {
+          "question": "What should you do during a market downturn?",
+          "options": [
+            "Sell everything immediately",
+            "Stick to your long-term plan",
+            "Try to time the market",
+            "Stop investing completely"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Market downturns are normal. Sticking to your long-term investment plan and continuing to invest regularly often leads to better outcomes."
+        },
+        {
+          "question": "What's a Roth IRA's main advantage for students?",
+          "options": [
+            "Immediate tax deduction",
+            "Tax-free growth and withdrawals in retirement",
+            "No contribution limits",
+            "Guaranteed returns"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Roth IRAs offer tax-free growth and tax-free withdrawals in retirement, which is especially valuable for young investors in lower tax brackets."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "UK Banking System Mastery",
+      "description": "Navigate the UK banking system like a pro",
+      "difficulty": "Advanced",
+      "questions": 9,
+      "points": 180,
+      "category": "Banking",
+      "passingScore": 8,
+      "quiz": [
+        {
+          "question": "What type of account is best for everyday spending and receiving money?",
+          "options": ["Savings Account", "Current Account", "Lifetime ISA", "Fixed-Term Bond"],
+          "correctAnswer": 1,
+          "explanation": "A current account is designed for daily transactions, receiving salary, paying bills, and using a debit card for purchases."
+        },
+        {
+          "question": "Which account is designed to help you save for your first home with a government bonus?",
+          "options": ["Student Account", "Junior ISA", "Lifetime ISA", "Regular Saver"],
+          "correctAnswer": 2,
+          "explanation": "The Lifetime ISA provides a 25% government bonus on contributions up to £4,000 per year, specifically for first-time home buyers or retirement."
+        },
+        {
+          "question": "What is a common feature of a student bank account?",
+          "options": ["Free mobile phone", "Interest-free overdraft", "Cashback on groceries", "No debit card"],
+          "correctAnswer": 1,
+          "explanation": "Student accounts typically offer interest-free overdrafts up to £3,000 to help students manage their finances during studies."
+        },
+        {
+          "question": "At what age can you usually open a teen current account in the UK?",
+          "options": ["5", "11", "16", "18"],
+          "correctAnswer": 2,
+          "explanation": "Most UK banks allow teenagers to open current accounts from age 16, though some offer teen accounts from age 11 with parental consent."
+        },
+        {
+          "question": "Which of these accounts is most likely to earn you interest on your savings?",
+          "options": ["Current Account", "Student Account", "Savings Account", "Debit Card Account"],
+          "correctAnswer": 2,
+          "explanation": "Savings accounts are specifically designed to earn interest on your money, while current accounts typically offer little to no interest."
+        },
+        {
+          "question": "What is the annual ISA allowance limit in the UK?",
+          "options": ["£10,000", "£15,000", "£20,000", "£25,000"],
+          "correctAnswer": 2,
+          "explanation": "The annual ISA allowance is £20,000, which you can split between Cash ISAs and Stocks & Shares ISAs as you choose."
+        },
+        {
+          "question": "What's the difference between a Direct Debit and Standing Order?",
+          "options": [
+            "There is no difference",
+            "Direct Debits are for varying amounts, Standing Orders are for fixed amounts",
+            "Standing Orders are for varying amounts, Direct Debits are for fixed amounts",
+            "Direct Debits are only for international payments"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Direct Debits allow companies to take varying amounts (like utility bills), while Standing Orders send fixed amounts regularly (like rent)."
+        },
+        {
+          "question": "What should you check when choosing a bank account?",
+          "options": [
+            "Only the interest rate",
+            "Overdraft rates, fees, and features that match your needs",
+            "Only the welcome bonus",
+            "Just the bank's location"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Consider overdraft rates, monthly fees, ATM access, digital features, and perks that align with your specific banking needs."
+        },
+        {
+          "question": "What protection do you have with the Direct Debit Guarantee?",
+          "options": [
+            "Protection against all bank charges",
+            "Protection against incorrect Direct Debit payments",
+            "Free overdraft protection",
+            "Guaranteed interest rates"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The Direct Debit Guarantee protects you against incorrect payments, offering immediate refunds if a company takes the wrong amount."
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "UK Tax System Deep Dive",
+      "description": "Master the complexities of the UK tax system",
+      "difficulty": "Advanced",
+      "questions": 10,
+      "points": 200,
+      "category": "Taxes",
+      "passingScore": 8,
+      "quiz": [
+        {
+          "question": "What is the UK personal allowance for 2024/25?",
+          "options": ["£11,850", "£12,570", "£13,500", "£15,000"],
+          "correctAnswer": 1,
+          "explanation": "The personal allowance for 2024/25 is £12,570, meaning you don't pay income tax on your first £12,570 of earnings."
+        },
+        {
+          "question": "How much money is part of the tax-free allowance?",
+          "options": ["£10,000", "£12,570", "£20,000", "£15,000"],
+          "correctAnswer": 1,
+          "explanation": "The current tax-free personal allowance is £12,570 for the 2024/25 tax year."
+        },
+        {
+          "question": "Who is responsible for monitoring taxes in the UK?",
+          "options": ["HMRC", "FCA", "Accounting firms", "Local councils"],
+          "correctAnswer": 0,
+          "explanation": "HMRC (HM Revenue and Customs) is the UK government department responsible for collecting taxes and monitoring tax compliance."
+        },
+        {
+          "question": "If I earn £25,000 a year, how much tax do I pay per year?",
+          "options": ["Around £2,500", "Around £1,000", "Around £1,500", "Around £3,000"],
+          "correctAnswer": 0,
+          "explanation": "On £25,000: First £12,570 is tax-free, remaining £12,430 taxed at 20% = £2,486 in income tax (around £2,500)."
+        },
+        {
+          "question": "What does National Insurance fund?",
+          "options": [
+            "Only the NHS",
+            "State pension, NHS, and benefits system",
+            "Only unemployment benefits",
+            "Local council services"
+          ],
+          "correctAnswer": 1,
+          "explanation": "National Insurance contributions fund the state pension, NHS healthcare, and the benefits system including unemployment and disability support."
+        },
+        {
+          "question": "What is the basic rate of income tax in the UK?",
+          "options": ["15%", "20%", "25%", "30%"],
+          "correctAnswer": 1,
+          "explanation": "The basic rate of income tax is 20%, applied to income between £12,571 and £50,270."
+        },
+        {
+          "question": "When is the deadline for online Self Assessment tax returns?",
+          "options": ["31st December", "31st January", "31st March", "5th April"],
+          "correctAnswer": 1,
+          "explanation": "The deadline for submitting online Self Assessment tax returns is 31st January following the end of the tax year."
+        },
+        {
+          "question": "What does a tax code of 1257L mean?",
+          "options": [
+            "You pay 1257% tax",
+            "Your personal allowance is £12,570",
+            "You owe £1,257 in tax",
+            "You get £1,257 back"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Tax code 1257L indicates your personal allowance is £12,570 (the number with the last digit removed, multiplied by 10)."
+        },
+        {
+          "question": "What is VAT and what's the standard rate?",
+          "options": [
+            "Value Added Tax at 15%",
+            "Value Added Tax at 20%",
+            "Variable Annual Tax at 25%",
+            "Voluntary Additional Tax at 10%"
+          ],
+          "correctAnswer": 1,
+          "explanation": "VAT (Value Added Tax) is charged on most goods and services at the standard rate of 20%."
+        },
+        {
+          "question": "Who needs to file a Self Assessment tax return?",
+          "options": [
+            "Everyone who works",
+            "Only company directors",
+            "Self-employed people and those with income over certain limits",
+            "Only people who owe tax"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Self Assessment is required for self-employed individuals, those earning over £100,000, people with rental income over £2,500, and others with complex tax situations."
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Financial Institutions & Regulations",
+      "description": "Understanding the regulatory framework of UK financial services",
+      "difficulty": "Advanced",
+      "questions": 6,
+      "points": 120,
+      "category": "Regulations",
+      "passingScore": 5,
+      "quiz": [
+        {
+          "question": "Which of the following is not dealt with by financial institutions?",
+          "options": ["Insurance", "Loans", "Shopping", "Investments"],
+          "correctAnswer": 2,
+          "explanation": "Financial institutions deal with financial services like insurance, loans, and investments, but not general shopping or retail."
+        },
+        {
+          "question": "Who oversees the financial services industry in the UK?",
+          "options": ["FCA and PRA", "HMRC", "Bank of England only", "Local councils"],
+          "correctAnswer": 0,
+          "explanation": "The FCA (Financial Conduct Authority) and PRA (Prudential Regulation Authority) jointly oversee the UK financial services industry."
+        },
+        {
+          "question": "What does the Bank of England do?",
+          "options": [
+            "Delivers monetary and financial stability to the population of England",
+            "Helps the population of England invest money",
+            "Gives financial advice to individuals",
+            "Provides personal banking services"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The Bank of England is the UK's central bank, responsible for monetary policy, financial stability, and regulating the banking system."
+        },
+        {
+          "question": "What is the role of the FCA?",
+          "options": [
+            "Setting interest rates",
+            "Protecting consumers and ensuring fair markets",
+            "Collecting taxes",
+            "Providing loans to banks"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The FCA (Financial Conduct Authority) protects consumers, ensures market integrity, and promotes competition in financial services."
+        },
+        {
+          "question": "What does the PRA focus on?",
+          "options": [
+            "Consumer protection only",
+            "Prudential regulation of banks and insurers",
+            "Setting tax rates",
+            "Personal financial advice"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The PRA (Prudential Regulation Authority) focuses on the safety and soundness of banks, building societies, and insurance companies."
+        },
+        {
+          "question": "Why is financial regulation important?",
+          "options": [
+            "To make banking more expensive",
+            "To protect consumers and maintain financial stability",
+            "To reduce competition",
+            "To increase government revenue"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Financial regulation protects consumers from unfair practices, ensures financial institutions are stable, and maintains confidence in the financial system."
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Mortgages & Property Finance",
+      "description": "Understanding mortgages and property financing in the UK",
+      "difficulty": "Advanced",
+      "questions": 7,
+      "points": 140,
+      "category": "Property",
+      "passingScore": 6,
+      "quiz": [
+        {
+          "question": "What is a mortgage?",
+          "options": [
+            "A type of savings account",
+            "A loan to buy property or land",
+            "A government grant",
+            "A type of insurance"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A mortgage is a secured loan specifically used to purchase property or land, where the property serves as collateral for the loan."
+        },
+        {
+          "question": "What is typically required before you can get a mortgage?",
+          "options": ["A lottery win", "A deposit and proof of income", "A student loan", "A credit card"],
+          "correctAnswer": 1,
+          "explanation": "Lenders require a deposit (typically 5-20% of property value) and proof of stable income to assess your ability to repay the mortgage."
+        },
+        {
+          "question": "What happens if you don't keep up with your mortgage payments?",
+          "options": [
+            "You get a bonus",
+            "The bank gives you more time automatically",
+            "You may lose your home",
+            "Nothing happens"
+          ],
+          "correctAnswer": 2,
+          "explanation": "If you consistently miss mortgage payments, the lender can repossess your home through a legal process to recover their money."
+        },
+        {
+          "question": "What is the usual length of a mortgage term?",
+          "options": ["1–3 years", "5–10 years", "25–35 years", "50 years"],
+          "correctAnswer": 2,
+          "explanation": "Most UK mortgages have terms of 25-35 years, allowing borrowers to spread payments over a long period to make them affordable."
+        },
+        {
+          "question": "Which of these can help first-time buyers in the UK?",
+          "options": ["Lifetime ISA", "Student Finance", "Credit card", "Car loan"],
+          "correctAnswer": 0,
+          "explanation": "The Lifetime ISA provides a 25% government bonus on savings up to £4,000 per year, specifically to help with first home purchases."
+        },
+        {
+          "question": "What is a typical deposit requirement for first-time buyers?",
+          "options": ["1-2%", "5-10%", "25-30%", "50%"],
+          "correctAnswer": 1,
+          "explanation": "First-time buyers typically need a deposit of 5-10% of the property value, though larger deposits often secure better interest rates."
+        },
+        {
+          "question": "What affects your mortgage interest rate?",
+          "options": [
+            "Only the Bank of England base rate",
+            "Your credit score, deposit size, and loan-to-value ratio",
+            "Only your age",
+            "Only the property location"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Mortgage rates depend on your credit score, deposit size, loan-to-value ratio, income, and the lender's assessment of risk."
+        }
+      ]
+    }
+  ]
+}

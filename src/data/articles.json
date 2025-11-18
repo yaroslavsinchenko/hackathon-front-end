@@ -1,0 +1,163 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "title": "Financial Literacy \uD83D\uDCB0",
+      "readTime": "5 min read",
+      "category": "Basics",
+      "content": "Financial literacy is the knowledge of various aspects of personal finance and the ability to make smart decisions about money. In a world where your financial future often depends on the daily choices you make, it's never too early to learn how to handle money wisely! 🌟\n\n## What is Financial Literacy? 🤔\n\nSimply put, financial literacy is the capability to understand financial concepts and apply this skill in decisions related to:\n- 💳 **Savings** - Putting money aside for future needs\n- 📈 **Investment** - Growing your money over time\n- 💸 **Debt management** - Handling borrowed money responsibly\n\nWhen you know how to create a budget, analyze spending, or evaluate loan offers, you're already acting with financial literacy! These skills can help you stretch your dollars further and avoid stress from unexpected expenses. 😌\n\n## Making Informed Choices 🎯\n\nOne of the biggest advantages of financial literacy is the ability to make informed choices. For example, knowing the difference between:\n- ✅ **\"Good debt\"** (like a student loan with low interest)\n- ❌ **\"Bad debt\"** (like high-interest credit card debt)\n\nThis knowledge can save you money and help you reach your goals faster! 🚀\n\n## Planning for Your Future 🔮\n\nFinancial literacy isn't just about today's challenges—it's about planning ahead:\n- **As a teenager**: Save for a computer, college, or your first car 🚗\n- **As you get older**: Focus on investing or saving for retirement 🏡\n\n## Why It Matters 💡\n\nBy building your financial literacy, you prepare yourself for:\n- 📊 Smart money management throughout life\n- 🛡️ Protection from scams and financial pitfalls\n- 🎉 Confidence in handling major life events\n\nTake these few minutes to start your financial education—it's one of the smartest investments you'll ever make! 💪\n\n---\n\n*Ready to test your knowledge? Take the quiz below!* 📝",
+      "quiz": [
+        {
+          "question": "What are the three main areas of financial literacy mentioned in the article?",
+          "options": [
+            "Savings, Investment, and Debt management",
+            "Banking, Shopping, and Spending",
+            "Credit cards, Loans, and Insurance",
+            "Budgeting, Taxes, and Retirement"
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "question": "What is an example of 'good debt' according to the article?",
+          "options": [
+            "High-interest credit card debt",
+            "A student loan with low interest rate",
+            "Payday loans",
+            "Store credit cards"
+          ],
+          "correctAnswer": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Understanding Cash, Virtual Currency, and Economic Concepts \uD83C\uDFE6",
+      "readTime": "5 min read",
+      "category": "Basics",
+      "content": "Money is an essential part of daily life, acting as the foundation for buying, selling, saving, and investing. Let's explore the different forms money takes and important economic concepts you should know! 💡\n\n## Cash: The Traditional Way 💵\n\nCash is physical currency—coins and banknotes you can hold in your hand. It's:\n- 🌍 **Widely accepted** around the world\n- 🤝 **Tangible** and immediate\n- 🍕 **Perfect for** buying snacks, transport, or tipping\n\nDespite digital payments growing, cash remains important in most economies!\n\n## Virtual Money: The Digital Revolution 💻\n\nVirtual currency is unregulated digital money not controlled by central banks. Examples include:\n- ₿ **Bitcoin** - The first cryptocurrency\n- 🚀 **Litecoin** - Faster transaction times\n- 💎 **XRP** - Used for international transfers\n\n**Important to know**: Virtual money can be innovative but comes with risks like:\n- 📊 High price volatility\n- 🔒 Security concerns\n- ⚠️ No government backing\n\nFor more info, check out this [crypto overview video](https://www.youtube.com/watch?v=SzAuB2FG79A)! 🎥\n\n## Currency Conversion 🌏\n\nTraveling abroad? You'll need currency conversion—changing your money into another country's currency. Exchange rates fluctuate based on:\n- 📈 Market demand\n- 📊 Economic data\n- 🏛️ Political events\n\nUnderstanding this helps you get the best value when traveling! ✈️\n\n## GDP: Measuring Economic Health 📊\n\nGross Domestic Product (GDP) measures all goods and services produced in a country. It's like a report card for the economy:\n- 📈 **Higher GDP** = Stronger economy\n- 📉 **Declining GDP** = Potential trouble\n\nGovernments use GDP to make important decisions about policy and investment! 🏛️\n\n## Inflation: The Silent Thief 🕵️\n\nNoticed prices going up over time? That's inflation! It's:\n- 💸 A gradual loss of purchasing power\n- 📈 Rising prices for everyday items\n- 🔍 Measured by tracking a \"basket\" of goods\n\nHigh inflation can erode your money's value, while deflation means your money buys more! Learn more at the [Bank of England's inflation guide](https://www.bankofengland.co.uk/knowledgebank/what-is-inflation). 🏦\n\n## Conclusion 🎯\n\nFrom coins in your pocket to digital currencies online, understanding money and economics helps you make smarter financial choices. Stay curious, stay informed, and you'll master your money! 💪\n\n---\n\n*Test your understanding with the quiz below!* 📝",
+      "quiz": [
+        {
+          "question": "What is a key risk associated with virtual currencies like Bitcoin?",
+          "options": [
+            "They are too slow for transactions",
+            "High price volatility and security issues",
+            "They can only be used online",
+            "They are controlled by governments"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "question": "What does GDP measure?",
+          "options": [
+            "The total population of a country",
+            "The value of all goods and services produced in a country",
+            "The amount of money in circulation",
+            "The inflation rate of a country"
+          ],
+          "correctAnswer": 1
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "How to Start Investing as a Student \uD83D\uDCDA\uD83D\uDCB0",
+      "readTime": "8 min read",
+      "category": "Investing",
+      "content": "Think investing is only for adults with lots of money? Think again! As a student, you have one of the most powerful investing tools: **time**. Starting early, even with small amounts, can lead to amazing results thanks to compound interest! 🚀\n\n## Why Start Investing as a Student? 🤔\n\n### The Power of Time ⏰\n- **Compound interest** works like magic over long periods\n- Even $50/month can grow to thousands over decades\n- Starting at 16 vs 26 can mean hundreds of thousands more at retirement! 💸\n\n### Learning by Doing 📖\n- Real experience beats textbook knowledge\n- Mistakes made with small amounts teach valuable lessons\n- Build confidence for larger investments later 💪\n\n## Getting Started: The Basics 🎯\n\n### 1. Emergency Fund First! 🚨\nBefore investing, save 3-6 months of expenses in a savings account. This is your safety net! 🛡️\n\n### 2. Start Small 🌱\n- Begin with $25-100 per month\n- Use apps like **Acorns** or **Stash** for micro-investing\n- Many brokers now offer $0 minimum accounts! 📱\n\n### 3. Choose Simple Investments 📊\n- **Index funds** - Own a piece of the whole market\n- **ETFs** - Like index funds but trade like stocks\n- Avoid individual stocks until you learn more 🎓\n\n## Student-Friendly Investment Options 🎒\n\n### Roth IRA 🏦\n- Tax-free growth and withdrawals in retirement\n- Contribute up to $6,000/year (2023 limit)\n- Perfect for students with part-time job income! 💼\n\n### 529 Education Savings Plan 🎓\n- Tax advantages for education expenses\n- Can be used for college, trade school, or K-12 tuition\n- Parents often set these up, but you can contribute too! 📚\n\n### Robo-Advisors 🤖\n- Automated investing based on your goals\n- Low fees and minimum investments\n- Great for beginners who want hands-off approach 🙌\n\n## Common Student Investing Mistakes ⚠️\n\n### 1. Trying to Get Rich Quick 💨\n- Avoid day trading and \"hot tips\"\n- Slow and steady wins the race 🐢\n\n### 2. Not Diversifying 🥚\n- Don't put all money in one stock or sector\n- Spread risk across different investments 🌈\n\n### 3. Emotional Investing 😰\n- Don't panic sell during market drops\n- Stick to your long-term plan 📈\n\n## Action Steps to Start Today! ✅\n\n1. **Open a brokerage account** (many are free for students)\n2. **Set up automatic investing** ($25-50/month)\n3. **Choose a simple index fund** (like S&P 500)\n4. **Keep learning** through books, podcasts, and courses 📚\n5. **Track your progress** but don't obsess over daily changes 📊\n\n## Remember: You've Got This! 💪\n\nInvesting as a student gives you a huge advantage. Start small, stay consistent, and let time work its magic. Your future self will thank you! 🙏\n\n---\n\n*Ready to test your investing knowledge?* 📝",
+      "quiz": [
+        {
+          "question": "What is the most powerful investing tool that students have?",
+          "options": [
+            "Large amounts of money",
+            "Time and compound interest",
+            "Access to insider information",
+            "Advanced trading software"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "question": "What should you do before starting to invest?",
+          "options": [
+            "Buy individual stocks immediately",
+            "Invest all your savings at once",
+            "Build an emergency fund first",
+            "Take out a loan to invest"
+          ],
+          "correctAnswer": 2
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Building Your First Budget  \uD83D\uDCCA\uD83D\uDCA1",
+      "readTime": "6 min read",
+      "category": "Budgeting",
+      "content": "Creating your first budget might seem scary, but it's actually one of the most empowering things you can do for your financial future! A budget is simply a plan for your money—telling it where to go instead of wondering where it went. 🎯\n\n## Why Budget? The Amazing Benefits! ✨\n\n### Take Control of Your Money 💪\n- Know exactly where every dollar goes\n- Stop living paycheck to paycheck\n- Feel confident about your financial decisions 😌\n\n### Reach Your Goals Faster 🚀\n- Save for that new phone, car, or college\n- Plan for fun activities without guilt\n- Build wealth over time 💰\n\n### Reduce Money Stress 😮‍💨\n- No more surprise expenses ruining your month\n- Sleep better knowing you're prepared\n- Avoid arguments about money 🤝\n\n## The Simple 50/30/20 Rule 📏\n\nThis beginner-friendly method divides your income into three categories:\n\n### 50% - Needs (Must-Haves) 🏠\n- Rent/housing costs\n- Food and groceries 🍎\n- Transportation 🚗\n- Phone bill 📱\n- Basic clothing 👕\n\n### 30% - Wants (Nice-to-Haves) 🎉\n- Entertainment and movies 🎬\n- Eating out 🍕\n- Hobbies and games 🎮\n- Shopping for fun 🛍️\n- Subscriptions (Netflix, Spotify) 📺\n\n### 20% - Savings & Debt 💳\n- Emergency fund 🚨\n- Savings goals 🎯\n- Paying off credit cards or loans 💸\n- Investing for the future 📈\n\n## Step-by-Step Budget Creation 📝\n\n### Step 1: Track Your Income 💵\n- Add up all money coming in\n- Include job wages, allowance, gifts 🎁\n- Use your **net income** (after taxes)\n\n### Step 2: List All Expenses 📋\n- Write down everything you spend money on\n- Use bank statements or apps to track 📱\n- Don't forget small purchases—they add up! ☕\n\n### Step 3: Categorize Expenses 📂\n- Sort into Needs, Wants, and Savings\n- Be honest about what's truly a \"need\" 🤔\n- Some items might fit multiple categories\n\n### Step 4: Do the Math 🧮\n- Income - Expenses = ?\n- **Positive number**: Great! Put extra toward savings 📈\n- **Negative number**: Time to cut some wants ✂️\n\n### Step 5: Adjust and Optimize 🔧\n- Look for ways to reduce expenses\n- Find cheaper alternatives 💡\n- Increase income if possible 📊\n\n## Budgeting Tools That Actually Work 🛠️\n\n### Apps 📱\n- **Mint** - Free and comprehensive\n- **YNAB** - \"You Need A Budget\" (great for beginners)\n- **PocketGuard** - Simple spending tracker\n\n### Old School Methods ✏️\n- **Envelope system** - Cash in labeled envelopes\n- **Spreadsheets** - Google Sheets or Excel\n- **Notebook** - Write it all down by hand 📓\n\n## Common Budgeting Mistakes to Avoid ⚠️\n\n### 1. Being Too Restrictive 😤\n- Allow some fun money or you'll give up\n- Budget for small treats and entertainment 🍦\n\n### 2. Forgetting Irregular Expenses 📅\n- Car maintenance, gifts, annual subscriptions\n- Set aside money monthly for these 💡\n\n### 3. Not Reviewing Regularly 🔄\n- Check your budget weekly at first\n- Adjust as your life changes 📈\n\n## Making It Stick: Pro Tips! 🌟\n\n### Start Small 🌱\n- Don't try to change everything at once\n- Pick 1-2 areas to improve first\n\n### Automate What You Can 🤖\n- Set up automatic savings transfers\n- Use autopay for bills to avoid late fees 📅\n\n### Celebrate Wins 🎉\n- Reward yourself for sticking to your budget\n- Share successes with friends and family 👨‍👩‍👧‍👦\n\n### Be Patient 🧘‍♀️\n- It takes 2-3 months to get the hang of it\n- Mistakes are normal—learn and adjust! 💪\n\n## Your Budget Journey Starts Now! 🚀\n\nRemember, a budget isn't about restricting your life—it's about making your money work for YOU. Start simple, be consistent, and watch your financial confidence grow! 📈\n\n---\n\n*Test your budgeting knowledge below!* 📝",
+      "quiz": [
+        {
+          "question": "In the 50/30/20 rule, what percentage should go to savings and debt?",
+          "options": ["50%", "30%", "20%", "10%"],
+          "correctAnswer": 2
+        },
+        {
+          "question": "What should you do if your expenses are higher than your income?",
+          "options": [
+            "Ignore it and hope for the best",
+            "Cut some wants or increase income",
+            "Stop budgeting completely",
+            "Only pay for needs and skip savings"
+          ],
+          "correctAnswer": 1
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Bank Accounts in England \uD83C\uDFE6\uD83C\uDDEC\uD83C\uDDE7",
+      "readTime": "7 min read",
+      "category": "Advanced",
+      "content": "Navigating the UK banking system can seem complex, but understanding your options is crucial for managing your money effectively. Whether you're a student, young professional, or just starting your financial journey, knowing about different bank accounts will help you make smart choices! 💡\n\n## Types of Bank Accounts in the UK 📋\n\n### Current Accounts (Checking Accounts) 💳\nYour everyday spending account for:\n- 💰 **Receiving salary** or student loans\n- 🛒 **Daily purchases** with debit card\n- 💸 **Paying bills** via direct debit\n- 🏧 **ATM withdrawals** across the UK\n\n**Key Features:**\n- Usually **no monthly fees** for basic accounts\n- **Overdraft facilities** (borrowing when you run out of money)\n- **Online and mobile banking** for 24/7 access 📱\n- **Contactless payments** up to £100 per transaction\n\n### Savings Accounts 💰\nFor growing your money over time:\n- 🎯 **Easy Access Savings** - Withdraw anytime, lower interest\n- 🔒 **Fixed Rate Bonds** - Lock money away, higher interest\n- 📈 **ISAs (Individual Savings Accounts)** - Tax-free savings up to £20,000/year\n- 🎓 **Junior ISAs** - For under-18s, parents can contribute\n\n### Student Accounts 🎓\nSpecial accounts for full-time students:\n- 🆓 **Interest-free overdrafts** up to £3,000\n- 🎁 **Welcome bonuses** (railcards, cashback)\n- 📱 **Student-friendly apps** and budgeting tools\n- 🏦 **Branch access** near universities\n\n## Major UK Banks and What They Offer 🏛️\n\n### High Street Banks 🏪\n- **Barclays** - Strong digital banking, student perks 💙\n- **HSBC** - Global presence, good for international students 🌍\n- **Lloyds** - Excellent customer service, local branches 🟢\n- **NatWest** - Great student support, financial education 💜\n- **Santander** - Competitive interest rates, cashback offers ❤️\n\n### Digital-First Banks 📱\n- **Monzo** - Instant notifications, spending insights 🧡\n- **Starling** - Award-winning app, fee-free spending abroad ⭐\n- **Revolut** - Multi-currency, cryptocurrency trading 💎\n- **Chase UK** - Cashback rewards, American banking expertise 🔵\n\n## Opening Your First UK Bank Account 📝\n\n### What You'll Need 📄\n- **Proof of identity** (passport, driving licence)\n- **Proof of address** (utility bill, council tax statement)\n- **Proof of income** (payslip, student loan letter)\n- **Initial deposit** (usually £1-£100)\n\n### The Application Process 🔄\n1. **Choose your bank** based on your needs 🎯\n2. **Apply online** or visit a branch 🏦\n3. **Provide documents** for verification ✅\n4. **Wait for approval** (usually 1-7 days) ⏰\n5. **Receive your debit card** and set up online banking 💳\n\n## Understanding UK Banking Terms 📚\n\n### Overdrafts 📉\n- **Arranged overdraft** - Pre-agreed borrowing limit\n- **Unarranged overdraft** - Going over your limit (expensive!)\n- **Interest rates** - Usually 35-40% APR for arranged overdrafts\n- **Buffer zones** - Small amounts (£15-£25) with no fees\n\n### Direct Debits vs Standing Orders 🔄\n- **Direct Debit** - Company takes varying amounts (bills, subscriptions)\n- **Standing Order** - You send fixed amounts regularly (rent, savings)\n- **Direct Debit Guarantee** - Protection against incorrect payments 🛡️\n\n### Banking Codes and Numbers 🔢\n- **Sort Code** - 6-digit bank identifier (e.g., 12-34-56)\n- **Account Number** - 8-digit personal identifier\n- **IBAN** - International format for overseas transfers 🌍\n- **BIC/SWIFT** - Bank identification for international payments\n\n## Smart Banking Tips for Young People 💡\n\n### Choosing the Right Account 🎯\n- **Compare overdraft rates** if you might need to borrow\n- **Look for student perks** like railcards or cashback 🎁\n- **Consider digital banks** for better spending insights 📊\n- **Check ATM networks** for fee-free withdrawals 🏧\n\n### Managing Your Money 💪\n- **Set up direct debits** for regular bills to avoid late fees\n- **Use budgeting apps** provided by your bank 📱\n- **Monitor your credit score** through free services\n- **Build emergency savings** even if it's just £5/week 🚨\n\n### Avoiding Common Pitfalls ⚠️\n- **Don't ignore overdraft charges** - they add up quickly!\n- **Read the fine print** on account terms and conditions\n- **Keep your contact details updated** to avoid missing important notices\n- **Use strong passwords** and enable two-factor authentication 🔒\n\n## Building Your Financial Future 🚀\n\nYour bank account is the foundation of your financial life in the UK. Choose wisely, manage responsibly, and don't be afraid to switch if your needs change. Most banks offer switching services to make moving easy! 🔄\n\nFor more information, visit [Money Helper](https://www.moneyhelper.org.uk/) - the UK government's free financial guidance service. 🇬🇧\n\n---\n\n*Test your UK banking knowledge!* 📝",
+      "quiz": [
+        {
+          "question": "What is the annual ISA allowance limit in the UK?",
+          "options": ["£10,000", "£15,000", "£20,000", "£25,000"],
+          "correctAnswer": 2
+        },
+        {
+          "question": "What's the difference between a Direct Debit and Standing Order?",
+          "options": [
+            "There is no difference",
+            "Direct Debits are for varying amounts, Standing Orders are for fixed amounts",
+            "Standing Orders are for varying amounts, Direct Debits are for fixed amounts",
+            "Direct Debits are only for international payments"
+          ],
+          "correctAnswer": 1
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Taxes in the UK \uD83D\uDCB7\uD83C\uDDEC\uD83C\uDDE7",
+      "readTime": "8 min read",
+      "category": "Advanced",
+      "content": "Taxes might seem boring, but they're a crucial part of adult life in the UK! Understanding how taxes work will help you keep more money in your pocket and avoid surprises. Let's break down the UK tax system in simple terms! 📊\n\n## Why Do We Pay Taxes? 🤔\n\nTaxes fund essential public services:\n- 🏥 **NHS** - Free healthcare for everyone\n- 🎓 **Education** - State schools and universities\n- 🚔 **Police and emergency services** - Keeping us safe\n- 🛣️ **Roads and infrastructure** - Transport networks\n- 💰 **Benefits system** - Support for those in need\n\n## Main Types of UK Taxes 📋\n\n### Income Tax 💼\nTax on money you earn from:\n- 💰 **Employment** (salary, wages, bonuses)\n- 🏢 **Self-employment** (freelance, business income)\n- 🏦 **Savings interest** (above certain limits)\n- 🏠 **Rental income** (if you're a landlord)\n\n### National Insurance (NI) 🆔\nContributions that fund:\n- 👴 **State pension** - Money when you retire\n- 🏥 **NHS funding** - Healthcare system\n- 💸 **Benefits** - Unemployment, disability support\n- 🤱 **Maternity/paternity pay** - Support for new parents\n\n### VAT (Value Added Tax) 🛒\n- **20% on most goods** and services you buy\n- **5% reduced rate** on some items (energy bills, children's car seats)\n- **0% zero rate** on essentials (food, books, children's clothes)\n- **Exempt items** - No VAT (insurance, education, healthcare)\n\n## Income Tax Rates and Bands 2024/25 📊\n\n### Personal Allowance 🆓\n- **£12,570** - You don't pay tax on your first £12,570 of income\n- **Reduces** if you earn over £100,000 (high earners)\n\n### Tax Bands 📈\n- **Basic rate (20%)** - £12,571 to £50,270\n- **Higher rate (40%)** - £50,271 to £125,140\n- **Additional rate (45%)** - Over £125,140\n\n### Example Calculation 🧮\nIf you earn **£25,000** per year:\n- First £12,570: **£0 tax** (personal allowance)\n- Remaining £12,430: **£2,486 tax** (20% rate)\n- **Total tax: £2,486** 💷\n\n## National Insurance Rates 2024/25 🆔\n\n### Employee Contributions 👨‍💼\n- **0%** on earnings up to £12,570\n- **12%** on earnings £12,571 to £50,270\n- **2%** on earnings above £50,270\n\n### Self-Employed Rates 👩‍💻\n- **Class 2 NI** - £3.45/week if profits over £6,515\n- **Class 4 NI** - 9% on profits £12,570 to £50,270, then 2%\n\n## Tax Codes Explained 🔢\n\nYour tax code tells your employer how much tax to deduct:\n- **1257L** - Standard code (personal allowance £12,570)\n- **BR** - Basic rate on all income (20%)\n- **D0** - Higher rate on all income (40%)\n- **NT** - No tax to deduct\n- **K codes** - You owe tax from previous years\n\n## PAYE System (Pay As You Earn) 💳\n\n### How It Works 🔄\n1. **Employer calculates** tax and NI on your salary\n2. **Deducts automatically** from your pay\n3. **Sends to HMRC** on your behalf\n4. **You receive** net pay (after tax)\n\n### Payslip Breakdown 📄\n- **Gross pay** - Total before deductions\n- **Income tax** - Based on your tax code\n- **National Insurance** - Employee contribution\n- **Pension** - Workplace pension (if enrolled)\n- **Net pay** - What you actually receive 💰\n\n## Self-Assessment Tax Returns 📝\n\nYou need to file if you:\n- 💼 **Are self-employed** with income over £1,000\n- 🏠 **Have rental income** over £2,500\n- 💰 **Earn over £100,000** per year\n- 📈 **Have investment income** over £10,000\n- 🌍 **Live abroad** but have UK income\n\n### Key Dates 📅\n- **31st January** - Deadline for online returns\n- **31st October** - Deadline for paper returns\n- **31st July** - Second payment on account due\n\n## Tax-Efficient Savings 💡\n\n### ISAs (Individual Savings Accounts) 🏦\n- **£20,000 annual limit** - No tax on interest or gains\n- **Cash ISA** - Savings account with tax-free interest\n- **Stocks & Shares ISA** - Invest without paying capital gains tax\n- **Lifetime ISA** - 25% government bonus for first-time buyers\n\n### Pension Contributions 👴\n- **Tax relief** on contributions up to £40,000/year\n- **Employer matching** - Free money from your workplace\n- **Compound growth** - Tax-free until retirement\n\n## Student-Specific Tax Info 🎓\n\n### Part-Time Jobs 💼\n- **Personal allowance applies** - First £12,570 tax-free\n- **Get tax code** from employer for correct deductions\n- **Claim refunds** if you've overpaid (common in summer jobs)\n\n### Student Loan Repayments 📚\n- **Not technically tax** but deducted through PAYE\n- **Plan 2 loans** - 9% on income over £27,295\n- **Plan 5 loans** - 9% on income over £25,000\n- **Automatically stops** when loan is repaid\n\n## Common Tax Mistakes to Avoid ⚠️\n\n### For Employees 👨‍💼\n- **Ignoring tax codes** - Check yours is correct\n- **Not claiming expenses** - Work-from-home, uniforms, tools\n- **Missing tax refunds** - HMRC owes you money!\n\n### For Self-Employed 👩‍💻\n- **Poor record keeping** - Save all receipts and invoices\n- **Missing deadlines** - Penalties start at £100\n- **Not claiming allowable expenses** - Reduce your tax bill legally\n\n## Getting Help with Taxes 🆘\n\n### Free Resources 🆓\n- **HMRC website** - Official guidance and calculators\n- **Citizens Advice** - Free, impartial help\n- **Money Helper** - Government financial guidance\n- **HMRC helplines** - Phone support for specific issues\n\n### Professional Help 💼\n- **Accountants** - For complex situations\n- **Tax advisors** - Specialist knowledge\n- **Online software** - TaxCalc, FreeAgent for self-employed\n\n## Your Tax Journey Starts Here! 🚀\n\nUnderstanding taxes early gives you a huge advantage. Start simple, keep good records, and don't be afraid to ask for help. The more you know, the more you can save! 💪\n\nFor official information, visit [HMRC's website](https://www.gov.uk/government/organisations/hm-revenue-customs) or call their helpline. 📞\n\n---\n\n*Test your UK tax knowledge!* 📝",
+      "quiz": [
+        {
+          "question": "What is the UK personal allowance for 2025/26?",
+          "options": ["£11,850", "£12,570", "£13,500", "£15,000"],
+          "correctAnswer": 1
+        },
+        {
+          "question": "What does National Insurance fund?",
+          "options": [
+            "Only the NHS",
+            "State pension, NHS, and benefits system",
+            "Only unemployment benefits",
+            "Local council services"
+          ],
+          "correctAnswer": 1
+        }
+      ]
+    }
+  ]
+}
